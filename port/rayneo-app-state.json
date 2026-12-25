@@ -1,8 +1,1 @@
-{
-  "versionName": "1.1.5",
-  "versionCode": 101050609,
-  "apkMd5": "77acf8e15f1bf2e5b3d7f61c0accfd72",
-  "processed_apk": "rayneo-ai-1.1.5-impeller-off.apk",
-  "apkSha256": "8b65886cfcf5832979ba967c5ebc87b1615b4e66d4105f84652ec26c76f31882",
-  "updated_at": "2026-12-22T00:10:00+08:00"
-}
+{"versionName":"1.1.6","versionCode":101060615,"apkMd5":"90199b001cb5812ec73a65ac1953a74d","processed_apk":"rayneo-ai-1.1.6-impeller-off.apk","apkSha256":"4648ba3d284f9efd292cd92b90d5b9f505fee32cbc03c75b0beccd9f1b12a213","updated_at":"2026-12-25T12:06:11+08:00"}
